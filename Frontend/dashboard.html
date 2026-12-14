@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Employee Management System</title>
+    <link rel="stylesheet" href="Styles/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <header>
+        <h1>Employee Management System</h1>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="employees.html">Employees</a>
+            <a href="#" onclick="logout(); return false;">Logout</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+
+        <h2>Admin Dashboard</h2>
+
+        <p>Welcome to Employee Management System</p>
+
+        <div class="dashboard-container">
+
+            <div class="dashboard-card">
+                <h3>Manage Employees</h3>
+
+                <p>
+                    Add, view, update and delete employee records.
+                </p>
+
+                <a href="employees.html" class="btn">
+                    View Employees
+                </a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Account</h3>
+
+                <p>
+                    Manage your administrator account.
+                </p>
+
+                <a href="#" onclick="logout(); return false;" class="btn">
+                    Logout
+                </a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Employee Management System. All rights reserved.</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
